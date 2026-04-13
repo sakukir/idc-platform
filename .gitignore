@@ -1,0 +1,5 @@
+build/
+.vscode/
+.idea/
+conf/wallet/
+conf/config.ini

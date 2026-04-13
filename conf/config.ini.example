@@ -1,0 +1,14 @@
+[oracle]
+wallet_path=/project/conf/wallet
+connstr=username/password@your_wallet_tns_alias
+
+[network]
+fileserver_host=127.0.0.1
+fileserver_port=5005
+ftp_host=127.0.0.1
+ftp_port=21
+
+[paths]
+project_root=/project
+data_root=/idcdata
+log_root=/log/project
